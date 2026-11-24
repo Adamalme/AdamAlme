@@ -76,6 +76,8 @@ My work focuses on turning telemetry into **actionable detections** using **KQL,
 
 ### 📋 Governance, Risk & Compliance (GRC)
 
+* 🔗 **[GRC Risk Register & Control Mapping (SOC 2 / ISO 27001 / NIST 800-53)](https://github.com/Adamalme/grc-risk-register)**
+
 **ISSO / Analyst – 340 Collective GRC Program (remote team project)**
 * Validated control mappings across **NIST 800-53, SOC 2, and ISO 27001** for AWS audit evidence automation (IAM, MFA, CloudTrail, S3 encryption, Security Hub)
 * Built a risk register and wrote control requirements for engineering teams
