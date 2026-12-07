@@ -57,6 +57,7 @@ My work focuses on turning telemetry into **actionable detections** using **KQL,
 * 🔗 **[Vulnerability Management Program Implementation](https://github.com/Adamalme/Vulnerability-managements-lab)**
 * 🔗 **[Programmatic Vulnerability Remediation (PowerShell & Bash)](https://github.com/Adamalme/-Scanning-a-Windows-VM-Authenticated-vs.-Unauthenticated/tree/main)**
 * 🔗 **[Windows VM Scanning: Auth vs. Unauth](https://github.com/Adamalme/Windows-VM-Scanning-Auth-vs.-Unauth)**
+* 🔗 **[Windows-vm-vulnerbility-scaning](https://github.com/Adamalme/windows-vm-vulnerability-scanning)**
 
 ### 📊 Security Operations (SOC)
 
