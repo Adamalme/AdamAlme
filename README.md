@@ -78,7 +78,13 @@ My work focuses on turning telemetry into **actionable detections** using **KQL,
 ### 📋 Governance, Risk & Compliance (GRC)
 
 * 🔗 **[GRC Risk Register & Control Mapping (SOC 2 / ISO 27001 / NIST 800-53)](https://github.com/Adamalme/grc-risk-register)**
-* 🔗 **[Third-Party Risk Assessment](https://github.com/Adamalme/third-party-risk-assessment)**: fictional vendor assessment with a security questionnaire, SOC 2 Type II review, rated findings and a recommendation
+* 🔗 **[Third-Party Risk Assessment](https://github.com/Adamalme/third-party-risk-assessment)**: fictional vendor assessment with a security questionnaire, SOC 2 Type II review, rated findings and a recommendation.
+* 🔗 **[Data Classification & DLP Lab](https://github.com/Adamalme/data-classification-dlp-lab) — Microsoft Purview lab design, data classification policies, six DLP rule designs, 13 planned tests, and an AI data leakage response playbook.**
+* 🔗 **[AI-Assisted GRC Automation | Vanta-Ready Design](https://github.com/Adamalme/ai-grc-automation) — Five planned AI-assisted workflows covering control monitoring, evidence gaps, risk registers, vendor assessments, and policy reviews using human oversight and proposed API/MCP integration.**
+
+  - **Status:** Design phase; implementation and integration pending.
+
+  - **Status:** Design completed in draft; implementation and testing pending. 
 
 **ISSO / Analyst – 340 Collective GRC Program (remote team project)**
 * Validated control mappings across **NIST 800-53, SOC 2, and ISO 27001** for AWS audit evidence automation (IAM, MFA, CloudTrail, S3 encryption, Security Hub)
