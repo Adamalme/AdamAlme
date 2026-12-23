@@ -9,13 +9,26 @@
 ---
 
 ## 👋 About Me
-I'm passionate about cybersecurity and love tackling complex challenges through hands-on projects. From vulnerability management to threat detection, these projects allow me to dive deep into the ever-evolving landscape of cybersecurity.
 
-I specialize in **Threat Hunting, Cloud Security, and Security Operations**, with hands-on experience building **end-to-end detection pipelines**, investigating advanced threats, and automating SOC workflows.
+I am a cybersecurity and Governance, Risk, and Compliance (GRC) professional and Founder of Gaashaan Cyber, an emerging cybersecurity consulting initiative based in Seattle, Washington.
 
-My work focuses on turning telemetry into **actionable detections** using **KQL, Microsoft Sentinel, Defender, and Python automation**.
+My background combines technical cybersecurity, risk management, security assessments, cloud security, and evidence-driven compliance practices.
 
-> **Mission:** *Secure the cloud. Uplift the community.*
+My portfolio focuses on:
+
+- Governance, Risk & Compliance (GRC)
+- Third-Party Risk Management (TPRM)
+- Vulnerability Management & Remediation
+- Security Operations & Threat Hunting
+- Cloud Security (Azure & AWS)
+- Data Loss Prevention (DLP)
+- AI Security & Compliance Automation
+
+Through hands-on projects and collaborative security initiatives, I explore how technical security controls can support business risk management, audit readiness, and regulatory compliance.
+
+I am open to GRC employment opportunities, cybersecurity consulting engagements, professional collaborations, and strategic partnerships.
+
+> **Mission:** Secure People. Protect Data. Build Trust.
 
 ---
 
@@ -77,12 +90,23 @@ My work focuses on turning telemetry into **actionable detections** using **KQL,
 
 ### 📋 Governance, Risk & Compliance (GRC)
 
-* 🔗 **[GRC Risk Register & Control Mapping (SOC 2 / ISO 27001 / NIST 800-53)](https://github.com/Adamalme/grc-risk-register)**
-* 🔗 **[Third-Party Risk Assessment](https://github.com/Adamalme/third-party-risk-assessment)**: fictional vendor assessment with a security questionnaire, SOC 2 Type II review, rated findings and a recommendation.
-* 🔗 **[Data Classification & DLP Lab](https://github.com/Adamalme/data-classification-dlp-lab) — Microsoft Purview lab design, data classification policies, six DLP rule designs, 13 planned tests, and an AI data leakage response playbook.**
-* 🔗 **[AI-Assisted GRC Automation | Vanta-Ready Design](https://github.com/Adamalme/ai-grc-automation) — Five planned AI-assisted workflows covering control monitoring, evidence gaps, risk registers, vendor assessments, and policy reviews using human oversight and proposed API/MCP integration.**
+- 🔗 **[GRC Risk Register & Control Mapping](https://github.com/Adamalme/grc-risk-register)**
+  - Risk assessments, risk treatment, and control mapping across SOC 2, ISO 27001, and NIST 800-53.
 
-## 🛡️ISSO / Analyst – 340 Collective GRC Program (remote team project)**
+- 🔗 **[Third-Party Risk Assessment (TPRM)](https://github.com/Adamalme/third-party-risk-assessment)**
+  - Fictional vendor assessment, security questionnaire, SOC 2 Type II review, risk-rated findings, and onboarding recommendations.
+
+- 🔗 **[Data Classification & DLP Lab](https://github.com/Adamalme/data-classification-dlp-lab)**
+  - Microsoft Purview lab design, classification policies, six DLP rule designs, 13 planned tests, and an AI data leakage response playbook.
+  - **Status:** Draft design; implementation and testing pending.
+
+- 🔗 **[AI-Assisted GRC Automation | Vanta-Ready Design](https://github.com/Adamalme/ai-grc-automation)**
+  - Five planned AI-assisted compliance workflows, human oversight, security guardrails, and proposed API/MCP integration.
+  - **Status:** Design phase; implementation and integration pending.
+
+
+## 🛡️ISSO / Analyst – 340 Collective GRC Program 
+*Remote Collaborative Team Project*
 * Validated control mappings across **NIST 800-53, SOC 2, and ISO 27001** for AWS audit evidence automation (IAM, MFA, CloudTrail, S3 encryption, Security Hub)
 * Built a risk register and wrote control requirements for engineering teams
 * Validating **Okta** identity and access: group-based app assignment, MFA/session policy, joiner/leaver workflows
@@ -108,7 +132,8 @@ My work focuses on turning telemetry into **actionable detections** using **KQL,
 
 | Certification | Issuer | Credential |
 |---|---|---|
-| CompTIA CySA+ | CompTIA | [Verify](https://www.credly.com/badges/e2e8afb1-3185-4955-9875-36c4d499d552/linked_in_profile) ||
+| CompTIA CySA+ | CompTIA | [Verify](https://www.credly.com/badges/e2e8afb1-3185-4955-9875-36c4d499d552/linked_in_profile) |
+
 
 ---
 
@@ -121,11 +146,25 @@ My work focuses on turning telemetry into **actionable detections** using **KQL,
 
 ---
 
+---
+
 ## 🌐 Connect With Me
 
-* 💼 **LinkedIn:** [https://www.linkedin.com/in/adam-alme/](https://www.linkedin.com/in/adam-alme/)
-* 📺 **YouTube:** [https://www.youtube.com/@adamalme933](https://www.youtube.com/@adamalme933)
+[![Gaashaan Cyber](https://img.shields.io/badge/Gaashaan_Cyber-003B5C?style=for-the-badge&logo=shield&logoColor=white)](https://gaashaancyber.framer.website)
+
+- 💼 **LinkedIn:** [Adam Alme](https://www.linkedin.com/in/adam-alme/)
+- 🛡️ **Company:** [Gaashaan Cyber](https://gaashaancyber.framer.website)
+- 📧 **Business Inquiries:** [gaashaancyber@gmail.com](mailto:gaashaancyber@gmail.com)
+- 📺 **YouTube:** [Adam Alme](https://www.youtube.com/@adamalme933)
+
+**Open to:** GRC employment, cybersecurity consulting, professional collaboration, and strategic partnerships.
 
 ---
 
 ⭐ *If you find my projects useful, feel free to star them and connect. Collaboration is always welcome.*
+
+
+
+
+
+
